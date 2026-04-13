@@ -1,0 +1,243 @@
+header{
+   border-bottom: 5px solid rgb(255, 255, 255);
+   box-shadow: rgb(57, 138, 163) 2px 8px 20px;
+    background-image: url("onca.jpg"); /* Define a imagem de fundo para o cabeçalho */
+    background-repeat: no-repeat; /* Impede que a imagem se repita */
+    background-size: cover; /* Faz com que a imagem cubra todo o espaço do cabeçalho */
+    background-position: center; /* Centraliza a imagem no cabeçalho */
+    height: 400px; /* Define a altura do cabeçalho */
+    display: flex; /* Define o layout flexível para o cabeçalho */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    align-items: center; /* Centraliza o conteúdo verticalmente */
+}
+ h1 {
+    font-family: "Georgia";
+    text-shadow: 2px 2px 6px #000000;
+    margin: 0; /* Remove a margem padrão do título */
+    font-size: 80px; /* Define o tamanho da fonte do título */
+    color: rgb(255, 255, 255);
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    /*background: linear-gradient(rgb(213, 227, 247),rgb(176, 198, 226));*/
+    background-color: rgb(183, 211, 248);
+}
+
+.cristo{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Alinha a imagem à direita */
+    width: auto; /* Define a largura do contêiner como automática para se ajustar ao conteúdo */
+    margin-right: 50px;
+    align-items: center; /* Alinha os itens ao final do contêiner */
+    height: 60vh; 
+}
+
+.cristo img {
+    border-radius: 50px; /*deixa arredondada as bordas da imagem*/
+    box-shadow: rgb(0, 0, 0) 2px 8px 20px; /*adiciona uma sombra à imagem para dar um efeito de profundidade*/
+}
+
+.cristo img:hover {
+    transform: scale(1.05); /*aumenta o tamanho da imagem ao passar o mause*/
+    transition: transform 0.3s ease /*define a duração e o tipo de transição para o efeito de hover*/
+}
+.cristo h2 {
+    display: flex;
+    justify-content: center;
+   
+}
+
+.alinhamento1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start; /* Alinha os itens horizontalmente */
+    gap: 20px; /* Distribui os itens com espaço entre eles */
+}
+
+
+
+.titulo h1 {
+    font-family: "Open Sans";
+    text-shadow: 2px 2px 7px #000000;
+    font-size: 90px;
+    color: rgb(0, 0, 0);
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+.titulo p {
+    font-family: "times";
+    font-size: 30px;
+    color: rgb(29, 29, 29);
+    margin-top: 20px;
+    margin-left: 50px;
+    font-weight: bold;
+    flex:1;        
+    }
+ 
+.titulo p a {
+    color: rgb(44, 44, 44);/* Remove o sublinhado do link */
+}  
+
+.titulo h3{
+    font-family: "times";
+    font-size: 25px;
+    color: rgb(29, 29, 29);
+    margin-top: 20px;
+    margin-left: 50px;
+    font-weight: bold;
+}
+
+.titulo h3 button{
+    border-radius: 15px;
+    font-size: 15px;
+    padding: 10px 10px;
+    background-color: royalblue;
+
+    border: rgb(0, 0, 0) 2px solid;
+    cursor: pointer;
+}
+
+.titulo h3 button a{
+    color: rgb(255, 255, 255);
+    font-family: "Georgia";
+    font-weight: bold;
+    text-decoration: none; 
+}
+
+.alinhamento2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end; /* Alinha os itens horizontalmente */
+    gap: 20px; /* Distribui os itens com espaço entre eles */
+    margin-right: 50px;
+    margin-top: 50px;
+}
+
+.fernando img {
+    border-radius: 50px; /*deixa arredondada as bordas da imagem*/
+    box-shadow: rgb(0, 0, 0) 2px 8px 20px; /*adiciona uma sombra à imagem para dar um efeito de profundidade*/
+    margin-left: 50px;
+}
+.fernando img:hover {
+    transform: scale(1.05); /*aumenta o tamanho da imagem ao passar o mause*/
+    transition: transform 0.3s ease /*define a duração e o tipo de transição para o efeito de hover*/
+}
+
+.fernando h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.titulo2 h1 {
+    font-family: "Open Sans";
+    text-shadow: 2px 2px 7px #000000;
+    font-size: 90px;
+    color: rgb(0, 0, 0);
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.titulo2 p {
+    font-family: "times";
+    font-size: 30px;
+    color: rgb(29, 29, 29);
+    font-weight: bold;
+    flex:1;
+}
+.titulo2 p a {
+    color: rgb(44, 44, 44);/* Remove o sublinhado do link */
+}
+
+.titulo2 h3{
+    font-family: "times";
+    font-size: 25px;
+    color: rgb(29, 29, 29);
+    margin-top: 50px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+
+}
+
+.titulo2 h3 button{
+    border-radius: 15px;
+    font-size: 15px;
+    padding: 10px 10px;
+    background-color: royalblue;
+
+    border: rgb(0, 0, 0) 2px solid;
+    cursor: pointer;
+}
+
+.titulo2 h3 button a{
+    color: rgb(255, 255, 255);
+    font-family: "Georgia";
+    font-weight: bold;
+    text-decoration: none; 
+}
+
+.titulo3 h1{
+    font-family: "Open Sans";
+    text-shadow: 2px 2px 7px #000000;
+    font-size: 90px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.alinhamento3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start; /* Alinha os itens horizontalmente */
+    gap: 20px; /* Distribui os itens com espaço entre eles */
+    margin-top: 50px;
+}
+
+.cataratas img {
+    border-radius: 50px; /*deixa arredondada as bordas da imagem*/
+    box-shadow: rgb(0, 0, 0) 2px 8px 20px; /*adiciona uma sombra à imagem para dar um efeito de profundidade*/
+    margin-right: 50px;
+}
+.cataratas img:hover {
+    transform: scale(1.05); /*aumenta o tamanho da imagem ao passar o mause*/
+    transition: transform 0.3s ease /*define a duração e o tipo de transição para o efeito de hover*/
+}
+.cataratas h2 {
+    display: flex;
+    justify-content: center;
+}
+.paragrafo{
+   font-family: "times";
+    font-size: 30px;
+    color: rgb(29, 29, 29);
+    font-weight: bold;
+    flex:1;
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.paragrafo p a {
+    color: rgb(44, 44, 44);/* Remove o sublinhado do link */
+}
+.paragrafo h3 button{
+    border-radius: 15px;
+    font-size: 15px;
+    padding: 10px 10px;
+    background-color: royalblue;
+
+    border: rgb(0, 0, 0) 2px solid;
+    cursor: pointer;
+}
+.paragrafo h3 button a{
+    color: rgb(255, 255, 255);
+    font-family: "Georgia";
+    font-weight: bold;
+    text-decoration: none; 
+}
